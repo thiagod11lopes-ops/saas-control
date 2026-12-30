@@ -1,0 +1,11 @@
+.DS_Store
+*.swp
+*~
+.env
+.env.local
+.env.production
+node_modules/
+.next/
+out/
+dist/
+coverage/
